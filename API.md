@@ -45,3 +45,10 @@ Adds a new item to a existing menu
 ### cbclicked
 * id - Unique ID of the created menu
 * datastate - Either "ON" or "OFF" if onoff ~= nil, otherwise nil
+
+## menu:blockInput
+Blocks all input to the trainer
+
+### Accepts:
+* state - Block input, either true or false
+* cb - Callback once done
