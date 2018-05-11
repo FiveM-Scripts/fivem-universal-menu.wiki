@@ -1,4 +1,6 @@
-# What is this?
+# Home
+
+## What is this?
 
 A menu built on [Scorpion Trainer](https://github.com/pongo1231/ScorpionTrainer) with a majority of the core rewritten, displaying content using NUI.
 
