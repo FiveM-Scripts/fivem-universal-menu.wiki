@@ -14,11 +14,11 @@ TriggerClientEvent("menu:registerModuleMenu", -1, "Hello", function(id)
 
 	TriggerClientEvent("menu:addModuleSubMenu", -1, id, "World", function(id2)
 
-		TriggerClientEvent("menu:addModuleItem", -1, id2, "Goodbye :(", nil, function(id3) end, function(id3, onoff) end)
+		TriggerClientEvent("menu:addModuleItem", -1, id2, "Goodbye :(", nil, nil, nil)
 
-	end, function(id2) end)
+	end, nil)
 
-end, function(id) end)
+end, nil)
 ```
 
 Note that you have to do this on the spot. Run this either once a player connects or at some other appropriate time.
