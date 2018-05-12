@@ -20,3 +20,5 @@ TriggerClientEvent("menu:registerModuleMenu", -1, "Hello", function(id)
 
 end, function(id) end)
 ```
+
+Note that you have to do this on the spot. Run this either once a player connects or at some other appropriate time.
