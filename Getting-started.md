@@ -14,7 +14,7 @@ TriggerClientEvent("menu:registerModuleMenu", -1, "Hello", function(id)
 
 	TriggerClientEvent("menu:addModuleSubMenu", -1, id, "World", function(id2)
 
-		TriggerClientEvent("menu:addModuleItem", -1, idd, "Goodbye :(", nil, function(id3) end, function(id3, onoff) end)
+		TriggerClientEvent("menu:addModuleItem", -1, id2, "Goodbye :(", nil, function(id3) end, function(id3, onoff) end)
 
 	end, function(id2) end)
 
