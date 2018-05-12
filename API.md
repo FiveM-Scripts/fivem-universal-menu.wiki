@@ -1,5 +1,11 @@
 # API
 
+## Notes
+
+* All callbacks are optional. Pass nil to disable a callback.
+
+## API Reference
+
 ## menu:registerModuleMenu
 Adds a new menu to the root
 
@@ -10,7 +16,7 @@ Adds a new menu to the root
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed args are nil
+* id - Unique ID of the created menu **or** nil if any of the passed args are nil (except callbacks)
 ### cbclicked
 * id - Unique ID of the created menu
 
@@ -25,7 +31,7 @@ Adds a new sub-menu to a existing menu
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed args are nil **or** parent is invalid
+* id - Unique ID of the created menu **or** nil if any of the passed args are nil (except callbacks) **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
 
@@ -41,7 +47,7 @@ Adds a new item to a existing menu
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed args are nil **or** parent is invalid
+* id - Unique ID of the created menu **or** nil if any of the passed args are nil (except callbacks) **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
 * datastate - Either "ON" or "OFF" if onoff ~= nil, otherwise nil
