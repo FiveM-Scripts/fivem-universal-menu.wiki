@@ -4,6 +4,8 @@
 
 \* - Optional, can be nil (**Make sure to not send 2 nil args next to each other, change to false if arg doesn't use it for functionality, this is a current FiveM bug**)
 
+* The API Reference only applies for the newest version
+
 ## API Reference
 
 ## menu:registerModuleMenu
