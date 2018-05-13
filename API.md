@@ -16,7 +16,7 @@ Adds a new menu to the root
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed non-optional args are nil
+* id - Unique ID of the created menu **or** nil on error **or** if any of the passed non-optional args are nil
 ### cbclicked
 * id - Unique ID of the created menu
 
@@ -31,7 +31,7 @@ Adds a new sub-menu to a existing menu
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed non-optional args are nil **or** parent is invalid
+* id - Unique ID of the created menu **or** nil on error **or** if any of the passed non-optional args are nil **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
 
@@ -47,7 +47,7 @@ Adds a new item to a existing menu
 
 ### Callbacks:
 ### cbdone
-* id - Unique ID of the created menu **or** nil if any of the passed non-optional args are nil **or** parent is invalid
+* id - Unique ID of the created menu **or** nil on error **or** if any of the passed non-optional args are nil **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
 * datastate - Either "ON" or "OFF" if onoff ~= nil, otherwise nil
@@ -57,4 +57,17 @@ Blocks all input to the trainer
 
 ### Accepts:
 * state - Block input, either true or false
-* cb - Callback once done
+
+## menu:isIDRegistered
+Checks if an ID is registered
+
+### Accepts:
+* id - The id
+* *cb - Callback
+
+### Callbacks:
+### cb
+* result - Either true if registered or false if not
+
+## menu:hideMenu
+Hides the menu
