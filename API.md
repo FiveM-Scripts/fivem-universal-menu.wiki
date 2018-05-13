@@ -2,7 +2,7 @@
 
 ## Notes
 
-* \* - Optional, can be nil (**Make sure to not send 2 nil args next to each other, change to false if arg doesn't use it for functionality, this is a current FiveM bug**)
+* \* - Optional, can be nil (**Change to false if arg doesn't use it for functionality instead for now, otherwise nothing might happen, this is a FiveM bug currently**)
 
 * The API Reference only applies for the newest version
 
@@ -41,7 +41,7 @@ Adds a new sub-menu to a existing menu
 Adds a new item to a existing menu
 
 ### Accepts:
-* menu- Menu to add the item to
+* *menu- Menu to add the item to (adds to root if nil)
 * name - Name of the item
 * *onoff - Append ON/OFF switch to the item, either true or false for start state, nil to disable
 * *cbdone - Callback once the item was created
