@@ -2,9 +2,11 @@
 
 It's a child's play!
 
-In your __resource.lua, either append
+If the whole purpose of the resource is to add stuff to the menu, append this to your `__resource.lua`:
 `dependency 'menu'`
 or simply attach 'menu' to your `dependencies` list.
+
+Otherwise, try calling any of the methods that contain a callback. If the menu resource is installed, the callback will be called.
 
 That's it! You can now start adding stuff to the menu.
 
