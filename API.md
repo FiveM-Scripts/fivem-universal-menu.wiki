@@ -65,7 +65,7 @@ Checks if an ID is registered
 
 ### Accepts:
 * id - The id
-* *cb - Callback
+* cb - Callback
 
 ### Callbacks:
 ### cb
@@ -73,3 +73,19 @@ Checks if an ID is registered
 
 ## menu:hideMenu
 Hides the menu
+
+## menu:exists
+Calls the callback if the menu resource exists, useful for checking
+### Accepts:
+* cb - Callback
+
+## menu:getVersion
+Returns the installed menu resource's version as a string arg in the callback
+_(as example version string would be `1.3` as of `14/05/18`)_
+
+### Accepts:
+* cb - Callback
+
+### Callbacks:
+### cb
+* version - Version of the installed menu resource
