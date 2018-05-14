@@ -6,4 +6,6 @@
 
 * Ability to create menus where you can add temporary items (useful for stuff like Player Lists)
 
-* More customizability! (Like font color or background)
+* More customizability! (Like font, font color and item background)
+
+* Subtitles!
