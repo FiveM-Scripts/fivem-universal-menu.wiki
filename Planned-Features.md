@@ -9,3 +9,5 @@
 * More customizability! (Like font, font color and item background)
 
 * Subtitles!
+
+* Descriptions! (Maybe even dynamic)
