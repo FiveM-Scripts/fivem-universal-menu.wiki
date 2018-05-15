@@ -4,6 +4,8 @@
 
 * \* - Optional, can be nil (**Change to false if arg doesn't use it for functionality instead for now, otherwise nothing might happen, this is a FiveM bug currently**)
 
+* Item/Menu Names cut off at 25 chars by default, limit adjustable by user
+
 * The API Reference only applies for the newest version
 
 ## API Reference
@@ -81,7 +83,7 @@ Calls the callback if the menu resource exists, useful for checking
 
 ## menu:getVersion
 Returns the installed menu resource's version as a string arg in the callback
-_(as example version string would be `1.3` as of `14/05/18`)_
+_(as example version string would be `2.0` as of `15/05/18`)_
 
 ### Accepts:
 * cb - Callback
@@ -89,3 +91,10 @@ _(as example version string would be `1.3` as of `14/05/18`)_
 ### Callbacks:
 ### cb
 * version - Version of the installed menu resource
+
+## menu:setDesc
+Sets the description of a specific item/menu. Also updates in real-time!
+
+### Accepts:
+* id - ID of the element
+* text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_
