@@ -2,7 +2,7 @@
 
 * API can be called from either both, client or server side
 
-* Adding content is on-the-spot. Hook onto `menu:setup` to add menu content.
+* Adding content is on-the-spot. Hook onto the `menu:setup` event to add menu content.
 
 * There's a "page threshold", after a configurable amount of items new items are moved to a new page
 
