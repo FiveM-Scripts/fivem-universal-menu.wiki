@@ -93,7 +93,7 @@ _(as example version string would be `2.0` as of `15/05/18`)_
 * version - Version of the installed menu resource
 
 ## menu:setDesc
-Sets the description of a specific item/menu. Also updates in real-time!
+Sets the description of a specific item/menu. Also updates in realtime!
 
 ### Accepts:
 * id - ID of the element
