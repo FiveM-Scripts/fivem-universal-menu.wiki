@@ -83,7 +83,7 @@ Calls the callback if the menu resource exists, useful for checking
 
 ## menu:getVersion
 Returns the installed menu resource's version as a string arg in the callback
-_(as example version string would be `2.0` as of `15/05/18`)_
+_(as example version string would be `2.1.2` as of `17/05/18`)_
 
 ### Accepts:
 * cb - Callback
