@@ -12,17 +12,13 @@ Otherwise, try calling any of the methods that contain a callback. If the menu r
 
 That's it! You can now start adding stuff to the menu.
 
-Here's an example on how to do it server-sided:
+You should create your menu items in the `menu:setup` event. Here's an example (on the client-side):
 ```lua
-TriggerClientEvent("menu:registerModuleMenu", -1, "Hello", function(id)
-
-	TriggerClientEvent("menu:addModuleSubMenu", -1, id, "World", function(id2)
-
-		TriggerClientEvent("menu:addModuleItem", -1, id2, "Goodbye :(", nil, nil, nil)
-
-	end, nil)
-
-end, nil)
+AddEventHandler("menu:setup", function()
+    TriggerEvent("menu:registerModuleMenu", "Hello", function(id)
+        TriggerEvent("menu:addModuleSubMenu", id, "World", function(id)
+		TriggerEvent("menu:addModuleItem", id, "Goodbye :(", nil, false, false)
+	end, false)
+    end, false)
+end
 ```
-
-Note that you have to do this on the spot. Run this either once a player connects or at some other appropriate time.
