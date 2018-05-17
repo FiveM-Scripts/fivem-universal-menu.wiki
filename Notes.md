@@ -2,7 +2,7 @@
 
 * API can be called from either both, client or server side
 
-* Adding content is in real-time. Hook onto the first time `playerConnect` (or similar) is called to add content and to make sure all the necessary stuff has been loaded.
+* Adding content is on-the-spot. Hook onto `menu:setup` to add menu content.
 
 * There's a "page threshold", after a configurable amount of items new items are moved to a new page
 
