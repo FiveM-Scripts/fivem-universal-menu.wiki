@@ -54,13 +54,13 @@ Adds a new item to a existing menu
 * id - Unique ID of the created menu **or** nil on error **or** if any of the passed non-optional args are nil **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
-* datastate - Either "ON" or "OFF" if onoff ~= nil, otherwise nil
+* datastate - Either `true` if "ON" or `false` if "OFF" if onoff ~= nil, otherwise `nil`
 
 ## menu:blockInput
 Blocks all input to the trainer
 
 ### Accepts:
-* state - Block input, either true or false
+* state - Block input, either `true` or `false`
 
 ## menu:isIDRegistered
 Checks if an ID is registered
@@ -74,7 +74,7 @@ Checks if an ID is registered
 * result - Either true if registered or false if not
 
 ## menu:hideMenu
-Hides the menu
+Hides (or rather **closes**) the menu
 
 ## menu:exists
 Calls the callback if the menu resource exists, useful for checking
