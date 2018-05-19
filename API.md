@@ -98,3 +98,43 @@ Sets the description of a specific item/menu. Also updates in realtime!
 ### Accepts:
 * id - ID of the element
 * text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_
+
+## menu:setGreyedOut
+Makes an item/menu greyed out. Same as above, updates in realtime.
+
+Notice the reversed args. That's because making `state` the last arg turns `false` into `nil` for some reason _sigh_.
+
+### Accepts:
+* state - `true` for greyed out, `false` for not
+* id - ID of the element
+
+## menu:isGreyedOut
+Returns to callback if item is greyed out.
+
+### Accepts:
+* id - ID of the element
+* cb - The callback
+
+### Callbacks:
+### cb
+* state - `true` for greyed out, `false` for not
+
+## menu:setRightText
+Sets a right text on an item. Does not work with menus or on-off switches!
+
+Also text length limit is 6 chars by default. It's user-configurable.
+
+### Accepts:
+* id - ID of the element
+* text - The text (`nil` to remove text)
+
+## menu:getRightText
+Returns the right text of an item to callback.
+
+### Accepts:
+* id - ID of the element
+* cb - The callback
+
+### Callbacks:
+### cb
+* text - Either the text or `nil` if there's none
