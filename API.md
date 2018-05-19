@@ -129,7 +129,7 @@ Also text length limit is 6 chars by default. It's user-configurable.
 * text - The text (`nil` to remove text)
 
 ## menu:getRightText
-Returns the right text of an item to callback.
+Returns to callback the right text of an item to callback.
 
 ### Accepts:
 * id - ID of the element
@@ -138,3 +138,13 @@ Returns the right text of an item to callback.
 ### Callbacks:
 ### cb
 * text - Either the text or `nil` if there's none
+
+## menu:isMenuShown
+Returns to callback if menu is being shown.
+
+### Accepts:
+* cb - The callback
+
+### Callbacks:
+### cb
+* state - Either `true` if menu is visible or `false` if not
