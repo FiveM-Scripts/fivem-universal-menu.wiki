@@ -120,7 +120,7 @@ Returns to callback if item is greyed out.
 * state - `true` for greyed out, `false` for not
 
 ## menu:setRightText
-Sets a right text on an item. Does not work with menus or on-off switches!
+Sets a right text on an item. Does not work with menus or on-off switches! Also again reeeeeeealtime!
 
 Also text length limit is 6 chars by default. It's user-configurable.
 
