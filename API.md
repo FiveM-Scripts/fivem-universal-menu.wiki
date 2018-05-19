@@ -100,7 +100,7 @@ Sets the description of a specific item/menu. Also updates in realtime!
 * text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_
 
 ## menu:setGreyedOut
-Makes an item/menu greyed out. Same as above, updates in realtime.
+Makes an item/menu greyed out. Same as above, updates in realtime. **This won't block any input, it's just visual.**
 
 Notice the reversed args. That's because making `state` the last arg turns `false` into `nil` for some reason _sigh_.
 
