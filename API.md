@@ -83,7 +83,7 @@ Calls the callback if the menu resource exists, useful for checking
 
 ## menu:getVersion
 Returns the installed menu resource's version as a string arg in the callback
-_(as example version string would be `2.3.1` as of `20/05/18`)_
+_(as example version string would be `2.3.2` as of `20/05/18`)_
 
 ### Accepts:
 * cb - Callback
@@ -100,7 +100,10 @@ Sets the description of a specific item/menu. Also updates in realtime!
 * text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_
 
 ## menu:setGreyedOut
-Makes an item/menu greyed out. Same as above, updates in realtime. **This won't block any input, it's just visual.**
+Makes an item/menu greyed out. Same as above, updates in realtime.
+
+~~This won't block any input, it's just visual.~~
+**As of v2.3.2, greyed out items block input. `cbclicked` won't be called on greyed out items either.**
 
 Notice the reversed args. That's because making `state` the last arg turns `false` into `nil` for some reason _sigh_.
 
