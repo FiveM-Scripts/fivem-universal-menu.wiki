@@ -103,7 +103,7 @@ Sets the description of a specific item/menu. Also updates in realtime!
 Makes an item/menu greyed out. Same as above, updates in realtime.
 
 ~~This won't block any input, it's just visual.~~
-**As of v2.3.2, greyed out items block input. `cbclicked` won't be called on greyed out items either.**
+**As of v2.3.3, greyed out items block input. `cbclicked` won't be called on greyed out items either.**
 
 Notice the reversed args. That's because making `state` the last arg turns `false` into `nil` for some reason _sigh_.
 
