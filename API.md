@@ -4,14 +4,14 @@
 
 * \* - Optional, can be nil (**Change to false if arg doesn't use it for functionality instead for now, otherwise nothing might happen, this is a FiveM bug currently**)
 
-* Item/Menu Names cut off at 25 chars by default, limit adjustable by user
+* Item/Menu Names cut off at 25 chars by default, limit adjustable by user.
 
-* The API Reference only applies for the newest version
+* The API Reference only applies for the newest version.
 
 ## API Reference
 
 ## menu:registerModuleMenu
-Adds a new menu to the root
+Adds a new menu to the root.
 
 ### Accepts:
 * name - Name of the menu
@@ -25,7 +25,7 @@ Adds a new menu to the root
 * id - Unique ID of the created menu
 
 ## menu:addModuleSubMenu
-Adds a new sub-menu to a existing menu
+Adds a new sub-menu to a existing menu.
 
 ### Accepts:
 * parent - Menu to add the sub-menu to
@@ -40,7 +40,7 @@ Adds a new sub-menu to a existing menu
 * id - Unique ID of the created menu
 
 ## menu:addModuleItem
-Adds a new item to a existing menu
+Adds a new item to a existing menu.
 
 ### Accepts:
 * *menu- Menu to add the item to (adds to root if nil)
@@ -57,13 +57,13 @@ Adds a new item to a existing menu
 * datastate - Either `true` if "ON" or `false` if "OFF" if onoff ~= nil, otherwise `nil`
 
 ## menu:blockInput
-Blocks all input to the trainer
+Blocks all input to the trainer.
 
 ### Accepts:
 * state - Block input, either `true` or `false`
 
 ## menu:isIDRegistered
-Checks if an ID is registered
+Checks if an ID is registered.
 
 ### Accepts:
 * id - The id
@@ -74,16 +74,17 @@ Checks if an ID is registered
 * result - Either true if registered or false if not
 
 ## menu:hideMenu
-Hides (or rather **closes**) the menu
+Hides (or rather **closes**) the menu (if menu is open).
 
 ## menu:exists
-Calls the callback if the menu resource exists, useful for checking
+Calls the callback if the menu resource exists, useful for checking.
+
 ### Accepts:
 * cb - Callback
 
 ## menu:getVersion
 Returns the installed menu resource's version as a string arg in the callback
-_(as example version string would be `2.3.2` as of `20/05/18`)_
+_(as example version string would be `2.3.3` as of `20/05/18`)_.
 
 ### Accepts:
 * cb - Callback
@@ -132,7 +133,7 @@ Also text length limit is 6 chars by default. It's user-configurable.
 * text - The text (`nil` to remove text)
 
 ## menu:getRightText
-Returns to callback the right text of an item to callback.
+Returns to callback the right text of an item to callback
 
 ### Accepts:
 * id - ID of the element
@@ -159,10 +160,10 @@ Removes an item/menu by ID. Note that empty menus will be automatically removed 
 * id - ID of the element
 
 ## menu:goBackMenu
-Goes back a menu. Genius.
+Goes back a menu (if menu is open). Genius.
 
 ## menu:goToMainMenu
-Goes back to main menu.
+Goes back to main menu (if menu is open).
 
 ## menu:setOnOffState
 Sets the state of an ON/OFF switch item.
