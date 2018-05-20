@@ -161,6 +161,9 @@ Removes an item/menu by ID. Note that empty menus will be automatically removed 
 ## menu:goBackMenu
 Goes back a menu. Genius.
 
+## menu:goToMainMenu
+Goes back to main menu.
+
 ## menu:setOnOffState
 Sets the state of an ON/OFF switch item.
 
