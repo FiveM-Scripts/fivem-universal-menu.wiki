@@ -54,7 +54,7 @@ Adds a new item to a existing menu.
 * id - Unique ID of the created menu **or** nil on error **or** if any of the passed non-optional args are nil **or** parent is invalid
 ### cbclicked
 * id - Unique ID of the created menu
-* *datastate - Either `true` if "ON" or `false` if "OFF" if onoff ~= nil, otherwise `nil` (can be left off)
+* *datastate - Either `true` if "ON" or `false` if "OFF" if onoff ~= nil, otherwise `nil` (can be left off if `onoff` == `nil`)
 
 ## menu:blockInput
 Blocks all input to the trainer.
