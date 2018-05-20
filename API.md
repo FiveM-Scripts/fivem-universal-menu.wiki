@@ -159,4 +159,4 @@ Removes an item/menu by ID. Note that empty menus will be automatically removed 
 * id - ID of the element
 
 ## menu:goBackMenu
-Goes back a menu.
+Goes back a menu. Genius.
