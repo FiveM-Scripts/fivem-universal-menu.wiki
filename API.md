@@ -165,16 +165,16 @@ Goes back a menu. Genius.
 Sets the state of an ON/OFF switch item.
 
 ### Accepts:
-* id - ID of the element
+* id - ID of the ON/OFF switch item
 * state - Either `true` for "ON" or `false` for "OFF"
 
 ## menu:getOnOffState
 Gets the state of an ON/OFF switch item.
 
 ### Accepts:
-* id - ID of the element
+* id - ID of the ON/OFF switch item
 * cb - The callback
 
 ### Callbacks:
 ### cb
-* state - Either `true` if "ON" or `false` if "OFF"
+* state - Either `true` if "ON", `false` if "OFF" or `nil` if item has no ON/OFF switch.
