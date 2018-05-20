@@ -160,3 +160,21 @@ Removes an item/menu by ID. Note that empty menus will be automatically removed 
 
 ## menu:goBackMenu
 Goes back a menu. Genius.
+
+## menu:setOnOffState
+Sets the state of an ON/OFF switch item.
+
+### Accepts:
+* id - ID of the element
+* state - Either `true` for "ON" or `false` for "OFF"
+
+## menu:getOnOffState
+Gets the state of an ON/OFF switch item.
+
+### Accepts:
+* id - ID of the element
+* cb - The callback
+
+### Callbacks:
+### cb
+* state - Either `true` if "ON" or `false` if "OFF"
