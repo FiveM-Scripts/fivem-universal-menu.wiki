@@ -8,7 +8,7 @@ AddEventHandler("menu:setup", function()
 		TriggerEvent("menu:addModuleItem", id, "Goodbye :(", nil, false, false)
 	end, false)
     end, false)
-end
+end)
 ```
 
 That's it!
