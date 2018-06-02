@@ -84,7 +84,7 @@ Calls the callback if the menu resource exists, useful for checking.
 
 ## menu:getVersion
 Returns the installed menu resource's version as a string arg in the callback
-_(as example version string would be `2.3.3` as of `20/05/18`)_.
+_(as example version string would be `2.4` as of `02/06/18`)_.
 
 ### Accepts:
 * cb - Callback
@@ -154,7 +154,10 @@ Returns to callback if menu is being shown.
 * state - Either `true` if menu is visible or `false` if not
 
 ## menu:removeByID
-Removes an item/menu by ID. Note that empty menus will be automatically removed and the user gets thrown to the main menu if that happens.
+Removes an item/menu by ID.
+~Note that empty menus will be automatically removed and the user gets thrown to the main menu if that happens.~
+**Since v2.4 menus will go back into "empty" state once they contain no items anymore.**
+
 
 ### Accepts:
 * id - ID of the element
