@@ -98,7 +98,7 @@ Sets the description of a specific item/menu. Also updates in realtime!
 
 ### Accepts:
 * id - ID of the element
-* text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_
+* text - The text _(Note: cuts off at 125 chars by default, limit adjustable by user)_ (v2.4.1 or higher: pass nil to remove description)
 
 ## menu:setGreyedOut
 Makes an item/menu greyed out. Same as above, updates in realtime.
